@@ -74,6 +74,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [FRED](https://fred.stlouisfed.org/) – Economic research data from the U.S. Federal Reserve.
 - [Quandl](https://www.quandl.com/) – Open and premium financial, economic, and alternative data.
 - [US Real Estate Listing Photo Data](https://www.october-ai.com/data) – Published prices for real estate photography, editing, virtual staging, video and floor plans in the US, plus MLS photo rules, each row sourced. CSV and JSON, CC BY 4.0.
+- [FranchisorMap US Franchise FDD & SBA Dataset](https://franchisormap.com/studies) - Open CC BY 4.0 dataset of 1,989 US franchise FDDs, 35,217 SBA 7(a)/504 loans across 1,751 banks, and 726 Item 8 supply-chain disclosures ([Zenodo DOI](https://doi.org/10.5281/zenodo.25311210), [GitHub](https://github.com/amosWeiskopf/us-franchise-fdd-sba-dataset)).
 
 ## Environment & Climate Data
 
