@@ -66,6 +66,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 - [HealthData.gov](https://www.healthdata.gov/) – U.S. healthcare datasets.
 - [OpenNeuro](https://openneuro.org/) – Public data for neuroscience research.
 - [Global Health Observatory (WHO)](https://www.who.int/data/gho) – World Health Organization's open health data.
+- [England Care Home CQC Rating Age (CareKeep)](https://carekeep.co.uk/state-of-care-home-ratings/) - Council-level CQC rating age, inherited ratings, and FSA hygiene matches across all 14,876 care homes in all 152 English councils (CSV/JSON, OGL v3.0 / CC BY 4.0, [DOI](https://doi.org/10.5281/zenodo.25325710)).
 
 ## Financial & Economic Data
 
