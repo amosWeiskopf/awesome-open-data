@@ -63,6 +63,7 @@ Open data enables transparency, innovation, and collaboration across science, go
 ## Healthcare & Medical Data
 
 - [CDC Data & Statistics](https://www.cdc.gov/datastatistics/index.html) – U.S. Centers for Disease Control public data.
+- [England Care Home CQC Rating Age](https://github.com/amosWeiskopf/england-care-home-cqc-rating-age) - Open council-level CQC inspection rating age, inherited ratings, and FSA food hygiene matches for all 14,876 care homes across all 152 English local authorities (CSV/JSON, OGL v3.0 / CC BY 4.0).
 - [HealthData.gov](https://www.healthdata.gov/) – U.S. healthcare datasets.
 - [OpenNeuro](https://openneuro.org/) – Public data for neuroscience research.
 - [Global Health Observatory (WHO)](https://www.who.int/data/gho) – World Health Organization's open health data.
